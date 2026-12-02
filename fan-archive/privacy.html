@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAN ARCHIVE 개인정보처리방침</title>
+<meta name="description" content="FAN ARCHIVE 개인정보처리방침 — 회원가입 없이 기기에만 저장하는 덕질 기록 앱">
+<style>
+  :root{
+    --violet:#5B4BFF;
+    --violet-soft:#F1F0FF;
+    --violet-line:#DED9FF;
+    --ink:#0E0F13;
+    --ink2:#41465A;
+    --muted:#6E7484;
+    --faint:#9AA0AE;
+    --line:#E9EBF1;
+    --bg:#F7F6FB;
+    --card:#FFFFFF;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic","맑은 고딕","Noto Sans KR",system-ui,sans-serif;
+    font-size:15.5px;line-height:1.78;letter-spacing:-.012em;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--violet-soft-link,#4A3AE0)}
+  .wrap{max-width:880px;margin:0 auto;padding:44px 20px 72px}
+  .top{
+    background:
+      radial-gradient(620px 300px at 92% -20%,rgba(255,255,255,.35),transparent 62%),
+      linear-gradient(126deg,#7E68FF 0%,#5B4BFF 46%,#4634D8 100%);
+    color:#fff;border-radius:24px;padding:34px 34px 30px;
+    box-shadow:0 26px 50px -34px rgba(46,32,120,.65);
+  }
+  .word{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:800;letter-spacing:.26em;color:rgba(255,255,255,.86)}
+  .word i{display:block;width:22px;height:2px;background:rgba(255,255,255,.6)}
+  h1{margin:14px 0 0;font-size:30px;line-height:1.28;font-weight:850;letter-spacing:-.045em}
+  .sub{margin:10px 0 0;font-size:14.5px;color:rgba(255,255,255,.82);font-weight:550}
+  .meta{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px}
+  .pill{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.28);font-size:12.5px;font-weight:700}
+  .pill b{font-weight:800}
+  .card{margin-top:20px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px 32px;box-shadow:0 16px 34px -30px rgba(20,18,60,.4)}
+  .summary{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+  .sbox{border:1px solid var(--violet-line);background:var(--violet-soft);border-radius:16px;padding:16px 16px 15px}
+  .sbox .k{font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--violet)}
+  .sbox .v{margin-top:6px;font-size:14.5px;font-weight:800;letter-spacing:-.03em}
+  .sbox .d{margin-top:3px;font-size:12px;color:var(--muted);line-height:1.6}
+  h2{
+    margin:44px 0 0;font-size:19px;line-height:1.4;font-weight:850;letter-spacing:-.035em;
+    display:flex;gap:10px;align-items:baseline;
+  }
+  h2 .n{font-size:12.5px;font-weight:800;letter-spacing:.06em;color:var(--violet)}
+  h2 + p, h2 + ul, h2 + ol, h2 + table, h2 + .note{margin-top:12px}
+  h3{margin:24px 0 8px;font-size:15.5px;font-weight:800;letter-spacing:-.02em}
+  p{margin:12px 0 0;color:var(--ink2)}
+  ul,ol{margin:12px 0 0;padding-left:20px;color:var(--ink2)}
+  li{margin:6px 0}
+  li::marker{color:var(--faint)}
+  b,strong{color:var(--ink);font-weight:800}
+  .note{margin-top:14px;border-left:3px solid var(--violet-line);background:#FBFAFF;border-radius:0 12px 12px 0;padding:13px 16px;font-size:13.5px;color:var(--muted);line-height:1.7}
+  .note b{color:var(--ink2)}
+  table{width:100%;border-collapse:collapse;margin-top:14px;font-size:13.5px}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;color:var(--ink2)}
+  th{background:#FAFAFE;color:var(--ink);font-weight:800;font-size:12.5px;letter-spacing:-.01em}
+  td b{font-weight:750}
+  .kv{margin-top:14px;display:grid;grid-template-columns:150px 1fr;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .kv > div{padding:11px 14px;border-bottom:1px solid var(--line);font-size:13.5px;color:var(--ink2)}
+  .kv > div:nth-last-child(-n+2){border-bottom:0}
+  .kv .k{background:#FAFAFE;font-weight:800;color:var(--ink)}
+  .contact{margin-top:20px;display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:var(--violet-soft);border:1px solid var(--violet-line);border-radius:16px;padding:18px 20px}
+  .contact .lab{font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--violet)}
+  .contact a{font-size:17px;font-weight:850;letter-spacing:-.02em;text-decoration:none;color:var(--ink)}
+  .contact a:hover{color:var(--violet)}
+  .foot{margin-top:34px;text-align:center;font-size:12.5px;color:var(--faint);line-height:1.8}
+  .effective{margin-top:26px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+  .effective b{color:var(--ink)}
+  @media (max-width:720px){
+    .wrap{padding:20px 14px 48px}
+    .top{padding:26px 22px 24px;border-radius:20px}
+    h1{font-size:25px}
+    .card{padding:24px 20px;border-radius:18px}
+    .summary{grid-template-columns:1fr}
+    .kv{grid-template-columns:110px 1fr}
+    table{display:block;overflow-x:auto;white-space:nowrap}
+  }
+  @media print{
+    body{background:#fff}
+    .wrap{max-width:none;padding:0}
+    .top{box-shadow:none;border-radius:0}
+    .card{border:0;box-shadow:none;padding:0;margin-top:16px}
+    h2{page-break-after:avoid}
+    table,.note,.kv{page-break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="word"><i></i>FAN ARCHIVE</div>
+    <h1>개인정보처리방침</h1>
+    <p class="sub">회원가입 없이, 기록은 기기에만. FAN ARCHIVE가 정보를 다루는 방식을 알려 드립니다.</p>
+    <div class="meta">
+      <span class="pill">시행일 <b>2026-12-02</b></span>
+      <span class="pill">문의 <b>cs.soso@daum.net</b></span>
+      <span class="pill">앱 <b>FAN ARCHIVE - 덕질 캘린더·가계부·포카</b></span>
+    </div>
+  </header>
+
+  <main class="card">
+
+    <p><b>FAN ARCHIVE</b>(이하 “앱”)는 이용자의 개인정보를 소중하게 생각합니다. 앱은 회원가입과 로그인이 없고, 개발자가 운영하는 서버로 이용자의 기록을 전송하지 않습니다. 이 방침은 앱이 어떤 정보를 어디에 저장하고, 광고·결제 과정에서 무엇이 오가는지를 투명하게 설명합니다.</p>
+
+    <div class="summary">
+      <div class="sbox">
+        <div class="k">COLLECT</div>
+        <div class="v">개인정보 수집 없음</div>
+        <div class="d">이름·이메일·전화번호·계정을 받지 않습니다.</div>
+      </div>
+      <div class="sbox">
+        <div class="k">STORE</div>
+        <div class="v">기기 안에만 저장</div>
+        <div class="d">기록·사진·티켓·지출은 이용자 기기의 로컬 저장소에 있습니다.</div>
+      </div>
+      <div class="sbox">
+        <div class="k">ADS &amp; PAY</div>
+        <div class="v">광고 ID · Google 결제</div>
+        <div class="d">AdMob 광고와 Google Play 인앱결제에 한해 Google이 처리합니다.</div>
+      </div>
+    </div>
+
+    <h2><span class="n">01</span>수집하는 개인정보</h2>
+    <p>앱은 다음 정보를 <b>수집하지 않습니다</b>.</p>
+    <ul>
+      <li>이름, 생년월일, 성별, 이메일, 전화번호, 주소 등 이용자를 식별할 수 있는 정보</li>
+      <li>계정 아이디·비밀번호 (앱은 계정을 만들지 않습니다)</li>
+      <li>위치 정보, 연락처, 통화·문자 기록, 캘린더, 건강 정보</li>
+      <li>이용자가 선택하지 않은 사진·파일</li>
+      <li>앱 밖의 다른 앱 사용 기록</li>
+    </ul>
+    <p>앱 안에서 이용자가 입력하는 최애 이름, 입덕일, 생일, 공연·지출 기록 등은 <b>이용자의 기기 안에서만</b> 쓰이는 기록이며, 개발자의 서버로 전송되지 않습니다.</p>
+
+    <h2><span class="n">02</span>기기 안에 저장되는 정보</h2>
+    <p>앱은 기능 제공을 위해 아래 정보를 이용자 기기의 로컬 저장소(앱 내 저장 공간)에 보관합니다.</p>
+    <div class="kv">
+      <div class="k">최애 프로필</div><div>이름, 활동 형태, 입덕일, 생일, 상징 색상, 이용자가 고른 프로필 사진</div>
+      <div class="k">소통 기록</div><div>날짜별 소통·사진·라이브 방송 횟수와 한 줄 메모</div>
+      <div class="k">티켓 · 후기</div><div>공연·팬미팅 정보, 좌석, 후기, 셋리스트, 인증샷</div>
+      <div class="k">포카 · 굿즈</div><div>보유·위시 체크리스트</div>
+      <div class="k">가계부</div><div>지출 내역, 예산, 소통 구독 결제 정보</div>
+      <div class="k">설정</div><div>알림 설정, 리포트 카드 스킨, PRO 이용 상태</div>
+      <div class="k">문의 초안</div><div>문의 유형, 답변 받을 이메일, 문의 내용(이용자가 앱에서 작성한 경우)</div>
+    </div>
+    <div class="note">
+      <b>사진은 기기 안에서 줄여서 보관합니다.</b> 프로필 사진은 320×320, 공연 인증샷은 720×540 크기의 JPEG로 앱이 직접 축소하며, 원본 파일을 서버로 보내지 않습니다. 사진 선택은 Android 사진 선택기(Photo Picker)를 통해 <b>이용자가 고른 사진만</b> 읽습니다.
+    </div>
+
+    <h2><span class="n">03</span>보관 기간과 파기</h2>
+    <ul>
+      <li>기기 안의 기록은 <b>앱을 삭제하거나 앱의 <b>설정 &gt; 데이터 &gt; 데이터 초기화</b>를 실행할 때 즉시 삭제</b>됩니다.</li>
+      <li>개발자는 이용자의 기록 사본을 서버에 보관하지 않으므로, 별도로 파기할 서버 데이터가 없습니다.</li>
+      <li>이용자가 직접 저장한 <b>백업 파일(JSON)</b>은 이용자의 기기 또는 이용자가 선택한 저장 위치에 남습니다. 앱은 이 파일을 읽거나 전송하지 않으며, 파일의 보관·삭제는 전적으로 이용자가 결정합니다.</li>
+      <li>앱을 삭제하면 기기 안 기록도 함께 사라집니다. 기기를 바꾸기 전에는 백업 파일을 저장해 두시기를 권합니다.</li>
+    </ul>
+
+    <h2><span class="n">04</span>광고 (Google AdMob)</h2>
+    <p>앱은 무료 플랜에서 하단 배너 광고를 표시하기 위해 <b>Google AdMob</b>을 사용합니다. 광고를 표시하는 과정에서 Google 및 그 파트너는 다음과 같은 정보를 처리할 수 있습니다.</p>
+    <ul>
+      <li>광고 식별자(Android 광고 ID, AAID)</li>
+      <li>기기 정보(모델, 운영체제 버전, 언어, 대략적인 네트워크 정보)</li>
+      <li>광고 노출·클릭 등 광고 상호작용 기록</li>
+    </ul>
+    <p>이 정보는 <b>이용자를 직접 식별하지 않는</b> 정보이며, 앱 개발자는 이를 별도로 저장하거나 다른 목적으로 이용하지 않습니다. 광고 식별자는 맞춤 광고 제공에 사용될 수 있고, 이용자는 기기 설정에서 이를 재설정하거나 삭제할 수 있습니다.</p>
+    <div class="note">
+      <b>맞춤 광고를 끄는 방법(Android):</b> 설정 &gt; 개인정보 보호 &gt; 광고 &gt; “광고 ID 삭제” 또는 “맞춤 광고 선택 해제”. 기기·OS 버전에 따라 메뉴 이름이 다를 수 있습니다. FAN ARCHIVE PRO를 이용하면 배너 광고가 표시되지 않습니다.
+    </div>
+    <p>Google의 정보 처리 방식은 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>과 <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google 광고 정책</a>에서 확인할 수 있습니다.</p>
+
+    <h2><span class="n">05</span>인앱결제 (Google Play)</h2>
+    <p>FAN ARCHIVE PRO는 <b>Google Play 인앱결제</b>로 구매합니다. 결제 정보(카드번호 등)는 Google이 처리하며, 앱은 카드 정보를 받거나 저장하지 않습니다. 앱은 구매가 완료되었는지 확인하기 위해 Google Play가 제공하는 구매 결과만 확인하고, PRO 이용 상태를 기기 안에 저장합니다.</p>
+    <p>결제·환불·구매 내역에 관한 사항은 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>과 Google Play 고객지원을 따릅니다.</p>
+
+    <h2><span class="n">06</span>제3자 제공 및 처리 위탁</h2>
+    <p>앱은 이용자의 개인정보를 판매하거나 제3자에게 제공하지 않습니다. 다만 광고와 결제 기능을 위해 아래 서비스를 이용하며, 해당 서비스의 처리 범위는 각 사의 정책을 따릅니다.</p>
+    <table>
+      <thead>
+        <tr><th>제공받는 자</th><th>목적</th><th>항목</th><th>보유</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><b>Google LLC</b><br>(AdMob)</td><td>광고 게재 및 측정</td><td>광고 ID, 기기·네트워크 정보, 광고 상호작용</td><td>Google 정책에 따름</td></tr>
+        <tr><td><b>Google LLC</b><br>(Google Play)</td><td>인앱결제 처리</td><td>Google 계정, 결제·구매 정보</td><td>Google 정책에 따름</td></tr>
+      </tbody>
+    </table>
+    <p>법령에 따라 수사기관 등이 적법한 절차로 요청하는 경우를 제외하고는 어떤 정보도 임의로 제공하지 않습니다.</p>
+
+    <h2><span class="n">07</span>이용자의 권리</h2>
+    <ul>
+      <li><b>열람</b>: 앱 화면에서 자신의 기록을 언제든 확인할 수 있습니다.</li>
+      <li><b>삭제</b>: <b>설정 &gt; 데이터 &gt; 데이터 초기화</b>로 앱 안의 모든 기록을 삭제할 수 있고, 앱을 삭제하면 기기 안 데이터도 함께 삭제됩니다.</li>
+      <li><b>이동·백업</b>: <b>설정 &gt; 데이터 &gt; 백업 파일 저장</b>으로 기록을 JSON 파일로 내려받아 직접 보관할 수 있습니다.</li>
+      <li><b>광고 식별자</b>: 기기 설정에서 광고 ID를 재설정·삭제할 수 있습니다.</li>
+      <li>그 밖의 문의는 아래 이메일로 연락 주시면 성실히 안내하겠습니다.</li>
+    </ul>
+    <div class="note">앱은 서버에 개인정보를 보관하지 않으므로, 개발자가 대신 삭제해 드릴 서버 데이터가 없습니다. 기기 안 기록은 위 방법으로 이용자가 직접 삭제하실 수 있습니다.</div>
+
+    <h2><span class="n">08</span>아동의 개인정보</h2>
+    <p>앱은 <b>만 13세 미만 아동을 대상으로 하지 않습니다.</b> 앱은 아동의 개인정보를 알면서 수집하지 않으며, 계정도 만들지 않습니다. 보호자께서 아동이 앱을 사용하였다고 판단되시면 아래 이메일로 알려 주시기 바랍니다.</p>
+
+    <h2><span class="n">09</span>개인정보의 국외 이전</h2>
+    <p>광고(AdMob)와 인앱결제(Google Play) 과정에서 Google LLC(미국)가 정보를 처리할 수 있습니다. 이전 항목·목적은 위 06항과 같으며, 이전 시점과 방법은 Google의 정책을 따릅니다. 앱의 기록 자체는 국외로 이전되지 않습니다.</p>
+
+    <h2><span class="n">10</span>안전성 확보 조치</h2>
+    <ul>
+      <li>기록은 이용자 기기 안에만 저장하고, 개발자 서버로 전송하지 않습니다.</li>
+      <li>광고·결제 등 외부 통신은 HTTPS로 암호화됩니다.</li>
+      <li>사진·알림 등 권한은 기능을 사용할 때만 최소한으로 요청합니다.</li>
+      <li>앱은 위치·연락처·저장소 전체 접근 권한을 요청하지 않습니다.</li>
+    </ul>
+
+    <h2><span class="n">11</span>방침의 변경</h2>
+    <p>이 방침은 법령·서비스 변경에 따라 개정될 수 있습니다. 중요한 변경이 있을 때에는 앱 내 공지사항 또는 Google Play 스토어 페이지를 통해 알리고, 개정된 방침의 시행일을 함께 표시합니다.</p>
+
+    <h2><span class="n">12</span>문의처</h2>
+    <p>개인정보 처리에 관한 문의, 불만, 권리 행사는 아래로 연락해 주세요.</p>
+    <div class="contact">
+      <span class="lab">EMAIL</span>
+      <a href="mailto:cs.soso@daum.net">cs.soso@daum.net</a>
+      <span style="font-size:12.5px;color:var(--muted)">확인하는 대로 최대한 빠르게 답변드립니다.</span>
+    </div>
+    <p style="font-size:13.5px;color:var(--muted);margin-top:14px">개인정보 보호책임자: FAN ARCHIVE 운영자 · 문의 이메일: cs.soso@daum.net</p>
+
+    <div class="effective">
+      <span>공고일 <b>2026-12-02</b> · 시행일 <b>2026-12-02</b></span>
+      <span>FAN ARCHIVE — 덕질 캘린더 · 가계부 · 포토카드 · 공연장 후기</span>
+    </div>
+  </main>
+
+  <p class="foot">본 방침은 FAN ARCHIVE 앱과 Google Play 스토어 등록 정보에 적용됩니다.<br>© 2026 FAN ARCHIVE. 기록은 이용자의 것입니다.</p>
+</div>
+</body>
+</html>
