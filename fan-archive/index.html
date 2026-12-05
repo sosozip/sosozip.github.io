@@ -1,0 +1,1176 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAFAFC">
+<title>FAN ARCHIVE — STAR</title>
+<!-- 확정 아이콘 A2 · 아카이브 카드 (시그니처 바이올렛) -->
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="icons/icon-60.png" sizes="60x60" type="image/png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+<!-- ─────────── 아이콘 스프라이트 ─────────── -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 10.6 12 4l8 6.6V19a1.4 1.4 0 0 1-1.4 1.4h-4.1v-6h-5v6H5.4A1.4 1.4 0 0 1 4 19z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V13M10 20V6M16 20v-5M22 20H2"/></symbol>
+  <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3 9.2V7a1.2 1.2 0 0 1 1.2-1.2h15.6A1.2 1.2 0 0 1 21 7v2.2a2.8 2.8 0 0 0 0 5.6V17a1.2 1.2 0 0 1-1.2 1.2H4.2A1.2 1.2 0 0 1 3 17v-2.2a2.8 2.8 0 0 0 0-5.6z"/><path d="M14 6v12" stroke-dasharray="1.6 2.4"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.2"/><path d="m16 16 4.2 4.2"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 9.4a6 6 0 1 0-12 0c0 4.2-1.4 5.6-1.4 5.6h14.8S18 13.6 18 9.4z"/><path d="M10.2 19a2 2 0 0 0 3.6 0"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M14.5 6 8.5 12l6 6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9.5 6l6 6-6 6"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9.5 6 6 6-6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5.5v13M5.5 12h13"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5.5 12h13"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6.5 6.5 11 11M17.5 6.5l-11 11"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 12.2c0 3.8-3.6 6.8-8 6.8-1 0-2-.15-2.9-.44L5 20l1.1-3.2A6.5 6.5 0 0 1 4 12.2C4 8.4 7.6 5.4 12 5.4s8 3 8 6.8z"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3.6" y="5" width="16.8" height="14" rx="2.4"/><circle cx="8.6" cy="9.8" r="1.4"/><path d="m4.4 17 4.6-4.4 3.2 3 2.6-2.2 4.8 4.2"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9.2" y="3.4" width="5.6" height="10" rx="2.8"/><path d="M5.8 11.6a6.2 6.2 0 0 0 12.4 0M12 17.8V21"/></symbol>
+  <symbol id="i-live" viewBox="0 0 24 24"><rect x="3.4" y="6.4" width="12.4" height="11.2" rx="2.6"/><path d="m16 11.6 4.6-2.7v6.4L16 12.6z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5.5 12.4 4.2 4.2 8.8-9.2"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><path d="M12 3.8v10.4M7.8 10l4.2 4.2L16.2 10M4.4 19.6h15.2"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3.2c.5 4.2 2.6 6.3 6.8 6.8-4.2.5-6.3 2.6-6.8 6.8-.5-4.2-2.6-6.3-6.8-6.8 4.2-.5 6.3-2.6 6.8-6.8z"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M4 8.2A2.2 2.2 0 0 1 6.2 6h11.6A2.2 2.2 0 0 1 20 8.2v9.6A2.2 2.2 0 0 1 17.8 20H6.2A2.2 2.2 0 0 1 4 17.8z"/><path d="M4 9.6h16"/><circle cx="16.4" cy="14.4" r="1.1"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M15.6 4.6 19.4 8.4 9.2 18.6l-4.6 1 1-4.6z"/><path d="m13.6 6.6 3.8 3.8"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 9.2h3l1.4-2.2h7.2L17 9.2h3v9.4H4z"/><circle cx="12" cy="13.4" r="3.2"/></symbol>
+  <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.8"/><path d="M12 4.2v2M12 17.8v2M4.2 12h2M17.8 12h2M6.6 6.6l1.4 1.4M16 16l1.4 1.4M17.4 6.6 16 8M8 16l-1.4 1.4"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v9.6M8.4 10l3.6 3.6L15.6 10M4.6 19.4h14.8"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3.6 7.4a1.6 1.6 0 0 1 1.6-1.6h3.4l1.6 2.2h7.6a1.6 1.6 0 0 1 1.6 1.6v7.8a1.6 1.6 0 0 1-1.6 1.6H5.2a1.6 1.6 0 0 1-1.6-1.6z"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M19 12a7 7 0 1 1-2.4-5.3"/><path d="M19.4 4.6v4.2h-4.2"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="m10.2 9.2 4.6 2.8-4.6 2.8z"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.4" width="14" height="9.2" rx="2.2"/><path d="M8.4 10.4V8a3.6 3.6 0 0 1 7.2 0v2.4"/></symbol>
+  <symbol id="i-note" viewBox="0 0 24 24"><path d="M6 3.8h9.4L19 7.4V20.2H6z"/><path d="M8.8 12h6.4M8.8 15.6h4.2"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M4 10.6V5h5.6l9 9-5.6 5.6z"/><circle cx="8" cy="9" r="1.2"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8.4h13.2M14 5l3.6 3.4-3.6 3.4"/><path d="M20 15.6H6.8M10 12.2 6.4 15.6 10 19"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4.4 7h15.2"/><path d="M9.6 7V5.6c0-.66.54-1.2 1.2-1.2h2.4c.66 0 1.2.54 1.2 1.2V7"/><path d="M6.6 7l.72 11.3c.05.77.69 1.38 1.47 1.38h6.42c.78 0 1.42-.6 1.47-1.38L17.4 7"/><path d="M10.3 10.6v5.9M13.7 10.6v5.9"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8.6" r="3"/><path d="M3.2 19.4c0-3.1 2.6-5 5.8-5s5.8 1.9 5.8 5"/><path d="M16.2 6.2a2.8 2.8 0 0 1 0 5.4M17.6 14.8c2 .5 3.4 2.1 3.4 4.6"/></symbol>
+  <symbol id="i-noad" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.2"/><path d="M6.4 17.6 17.6 6.4"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></symbol>
+  <!-- 소통 앱 자체 아이콘 A안(파스텔 라운드 배지) · 30×30 원본 파일 그대로 — 배경 그라데이션·화이트 하이라이트·글리프 -->
+  <symbol id="icoA-bubble" viewBox="0 0 30 30"><defs><linearGradient id="icoA-bubble-bg" x1="0" y1="0" x2=".38" y2="1"><stop offset="0" stop-color="#E7F1FF"/><stop offset="1" stop-color="#C6DCFF"/></linearGradient></defs><rect width="30" height="30" rx="11" fill="url(#icoA-bubble-bg)"/><rect x=".5" y=".5" width="29" height="29" rx="10.5" fill="none" stroke="#fff" stroke-opacity=".8"/> <g transform="translate(6 6) scale(0.75)"><path d="M7.2 4.6H16.8C19.23 4.6 21.2 6.57 21.2 9V13.2C21.2 15.63 19.23 17.6 16.8 17.6H11.4L7.6 20.7V17.6H7.2C4.77 17.6 2.8 15.63 2.8 13.2V9C2.8 6.57 4.77 4.6 7.2 4.6Z" fill="#4A88F2"/><circle cx="8.1" cy="11.2" r="1.15" fill="#fff"/><circle cx="12" cy="11.2" r="1.15" fill="#fff"/><circle cx="15.9" cy="11.2" r="1.15" fill="#fff"/></g></symbol>
+  <symbol id="icoA-fromm" viewBox="0 0 30 30"><defs><linearGradient id="icoA-fromm-bg" x1="0" y1="0" x2=".38" y2="1"><stop offset="0" stop-color="#F4EEFF"/><stop offset="1" stop-color="#DED0FF"/></linearGradient></defs><rect width="30" height="30" rx="11" fill="url(#icoA-fromm-bg)"/><rect x=".5" y=".5" width="29" height="29" rx="10.5" fill="none" stroke="#fff" stroke-opacity=".8"/> <g transform="translate(6 6) scale(0.75)"><path d="M3 8.3C3 6.7 4.3 5.4 5.95 5.4H18.05C19.7 5.4 21 6.7 21 8.3V14.3C21 15.9 19.7 17.2 18.05 17.2H5.95C4.3 17.2 3 15.9 3 14.3Z" fill="#FFFFFF"/><path d="M4.1 6.8L12 12.1L19.9 6.8" fill="none" stroke="#8E68E8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 10.9C11.1 10.2 9.9 9.2 9.9 8.2C9.9 7.45 10.45 6.95 11.25 6.95C11.63 6.95 11.92 7.13 12 7.38C12.08 7.13 12.37 6.95 12.75 6.95C13.55 6.95 14.1 7.45 14.1 8.2C14.1 9.2 12.9 10.2 12 10.9Z" fill="#F279A6"/></g></symbol>
+  <symbol id="icoA-weverse" viewBox="0 0 30 30"><defs><linearGradient id="icoA-weverse-bg" x1="0" y1="0" x2=".38" y2="1"><stop offset="0" stop-color="#E3FAF3"/><stop offset="1" stop-color="#BEEFE2"/></linearGradient></defs><rect width="30" height="30" rx="11" fill="url(#icoA-weverse-bg)"/><rect x=".5" y=".5" width="29" height="29" rx="10.5" fill="none" stroke="#fff" stroke-opacity=".8"/> <g transform="translate(6 6) scale(0.75)"><path d="M21.6 3.5L2.6 11.2L10.9 13.9Z" fill="#12B096"/><path d="M21.6 3.5L10.9 13.9L11.8 20.9Z" fill="#57D6BC"/><path d="M21.6 3.5L10.9 13.9" stroke="#fff" stroke-width=".9"/></g></symbol>
+  <symbol id="icoA-custom" viewBox="0 0 30 30"><defs><linearGradient id="icoA-custom-bg" x1="0" y1="0" x2=".38" y2="1"><stop offset="0" stop-color="#F2F3F8"/><stop offset="1" stop-color="#E1E4ED"/></linearGradient></defs><rect width="30" height="30" rx="11" fill="url(#icoA-custom-bg)"/><rect x=".5" y=".5" width="29" height="29" rx="10.5" fill="none" stroke="#fff" stroke-opacity=".8"/> <g transform="translate(6 6) scale(0.75)"><path d="M12 6.6V17.4" stroke="#7D8496" stroke-width="2.4" stroke-linecap="round"/><path d="M6.6 12H17.4" stroke="#7D8496" stroke-width="2.4" stroke-linecap="round"/></g></symbol>
+</svg>
+
+<div class="stage">
+  <div class="phone" id="phone">
+
+    <!-- 상태바 -->
+    <div class="statusbar">
+      <span class="statusbar__time">9:41</span>
+      <span class="statusbar__icons">
+        <svg width="17" height="11" viewBox="0 0 17 11" fill="currentColor" aria-hidden="true">
+          <rect x="0" y="7.2" width="3" height="3.8" rx="1"/><rect x="4.6" y="5.2" width="3" height="5.8" rx="1"/>
+          <rect x="9.2" y="2.8" width="3" height="8.2" rx="1"/><rect x="13.8" y="0" width="3" height="11" rx="1"/>
+        </svg>
+        <svg width="16" height="11" viewBox="0 0 16 11" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+          <path d="M1.2 3.6a10 10 0 0 1 13.6 0"/><path d="M3.8 6.3a6.4 6.4 0 0 1 8.4 0"/><path d="M6.4 9a2.7 2.7 0 0 1 3.2 0"/>
+        </svg>
+        <svg width="25" height="12" viewBox="0 0 25 12" aria-hidden="true">
+          <rect x="0.6" y="0.6" width="20" height="10.8" rx="3.2" fill="none" stroke="currentColor" stroke-opacity=".38" stroke-width="1.1"/>
+          <rect x="2.3" y="2.3" width="15" height="7.4" rx="2" fill="currentColor"/>
+          <path d="M22.6 4.2v3.6a2 2 0 0 0 0-3.6z" fill="currentColor" fill-opacity=".45"/>
+        </svg>
+      </span>
+    </div>
+
+    <div class="screens">
+
+      <!-- ═══════════ 01 · 최애 홈 & 소통 달력 ═══════════ -->
+      <section class="screen is-active" id="screen-home" aria-label="최애 홈">
+        <header class="topbar topbar--brand">
+          <div class="brand">
+            <span class="brand__mark"><img src="icons/icon.svg" alt="" width="18" height="18"></span>
+            FAN ARCHIVE
+          </div>
+          <div class="topbar__tools">
+            <button class="prochip" type="button" id="open-pro" aria-label="FAN ARCHIVE PRO">PRO</button>
+            <button class="iconbtn" type="button" id="open-search" aria-label="통합 검색"><svg viewBox="0 0 24 24"><use href="#i-search"/></svg></button>
+            <button class="iconbtn" type="button" id="open-settings" aria-label="알림과 설정"><svg viewBox="0 0 24 24"><use href="#i-bell"/></svg><i class="iconbtn__dot" id="bell-dot"></i></button>
+          </div>
+        </header>
+
+        <div class="scroll" id="scroll-home">
+          <div class="fav">
+            <button class="fav__hit" type="button" id="open-profile" aria-label="최애 프로필 편집">
+              <span class="fav__avatar" aria-hidden="true" id="fav-avatar"><img class="fav__avatar-img" id="fav-photo" alt="" hidden><span id="fav-initial">S</span></span>
+              <span class="fav__meta">
+                <span class="fav__name"><span id="fav-name">STAR</span><svg class="fav__check" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><svg class="fav__pen" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pen"/></svg></span>
+                <span class="fav__sub" id="fav-sub">솔로 아티스트 · <b id="since-days">+520일</b> 함께</span>
+              </span>
+            </button>
+            <button class="favswitch" type="button" id="open-artists" aria-label="최애 아티스트 전환">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-swap"/></svg>
+              <span>전환</span>
+            </button>
+            <button class="swatch" type="button" id="swatch" aria-label="최애 상징 컬러 변경">
+              <i class="swatch__dot"></i>
+              <span class="swatch__hex" id="swatch-hex">#5B4BFF</span>
+            </button>
+          </div>
+
+          <div class="kpis">
+            <div class="kpi">
+              <span class="kpi__label">기념일</span>
+              <div class="kpi__value" id="kpi-since">+520<span class="kpi__unit">일</span></div>
+              <span class="kpi__foot" id="kpi-since-foot">2025.06.28</span>
+            </div>
+            <div class="kpi">
+              <span class="kpi__label">생일</span>
+              <div class="kpi__value" id="kpi-bday">D-14</div>
+              <span class="kpi__foot" id="kpi-bday-foot">12.14 월요일</span>
+            </div>
+            <button class="kpi kpi--accent kpi--link" type="button" id="kpi-concert-card" aria-label="다음 공연 일정 · 오프 티켓 등록">
+              <span class="kpi__label" id="kpi-concert-label">콘서트</span>
+              <span class="kpi__value" id="kpi-concert">D-9</span>
+              <span class="kpi__foot" id="kpi-concert-foot">12.09 수요일</span>
+            </button>
+          </div>
+
+          <section class="card cal">
+            <div class="cal__head">
+              <div class="cal__headtext">
+                <p class="cal__title" id="cal-title">11월 소통 캘린더</p>
+                <p class="cal__sub" id="cal-sub">총 18일 소통 · 142건</p>
+              </div>
+              <div class="cal__nav">
+                <button class="navbtn" type="button" id="cal-prev" aria-label="이전 달"><svg viewBox="0 0 24 24"><use href="#i-left"/></svg></button>
+                <span class="cal__ym" id="cal-ym">2026.11</span>
+                <button class="navbtn" type="button" id="cal-next" aria-label="다음 달"><svg viewBox="0 0 24 24"><use href="#i-right"/></svg></button>
+              </div>
+            </div>
+
+            <ul class="legend">
+              <li><i class="dot dot--msg"></i>소통</li>
+              <li><i class="dot dot--photo"></i>사진</li>
+              <li><i class="dot dot--live"></i>라이브 방송</li>
+            </ul>
+
+            <div class="cal__week"><span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span></div>
+            <div class="cal__grid" id="cal-grid"></div>
+          </section>
+
+          <button class="card recent" type="button" id="recent-card">
+            <span class="recent__ico"><svg viewBox="0 0 24 24"><use href="#i-chat"/></svg></span>
+            <span class="recent__body">
+              <span class="recent__k" id="recent-k">최근 소통 · 11.28 (토)</span>
+              <span class="recent__v" id="recent-v">소통 13 · 사진 3 · 라이브 방송 1</span>
+            </span>
+            <span class="recent__time" id="recent-time">22:00</span>
+          </button>
+
+          <section class="quick">
+            <div class="quick__counts" id="quick-counts"></div>
+            <button class="btn btn--primary btn--wide" type="button" id="quick-open">
+              <svg class="btn__ico" viewBox="0 0 24 24"><use href="#i-plus"/></svg>
+              <span id="quick-open-label">오늘 소통 기록하기</span>
+            </button>
+          </section>
+        </div>
+      </section>
+
+      <!-- ═══════════ 02 · 소통 월말정산 리포트 ═══════════ -->
+      <section class="screen" id="screen-report" aria-label="월말정산 리포트">
+        <header class="topbar">
+          <div>
+            <h1 class="topbar__title" id="rep-title">월말정산</h1>
+            <p class="topbar__sub" id="rep-sub">최애와 보낸 한 달을 숫자로</p>
+          </div>
+          <button class="chip chip--month" type="button" id="rep-month">
+            <span id="rep-month-label">2026.11</span>
+            <svg viewBox="0 0 24 24"><use href="#i-down"/></svg>
+          </button>
+        </header>
+
+        <div class="scroll" id="scroll-report">
+          <div class="repbar">
+            <div class="repbar__row">
+              <span class="repbar__k">리포트 카드 스킨</span>
+              <div class="tpls" id="rep-tpl" role="group" aria-label="리포트 카드 스킨">
+                <button class="tpl is-on" type="button" data-tpl="simple">심플</button>
+                <button class="tpl" type="button" data-tpl="dark">다크</button>
+                <button class="tpl" type="button" data-tpl="gradient" title="파스텔 그라데이션" aria-label="파스텔 그라데이션">파스텔</button>
+              </div>
+            </div>
+            <button class="repbar__wm" type="button" id="rep-wm" role="switch" aria-checked="false" aria-label="리포트 워터마크 숨기기">
+              <span class="repbar__wm-k">워터마크 숨기기 <em id="rep-wm-pro">PRO</em></span>
+              <span class="switch"><i></i></span>
+            </button>
+          </div>
+
+          <article class="ticket" id="report-ticket">
+            <div class="ticket__top">
+              <div class="ticket__row">
+                <span class="eyebrow" id="rep-eyebrow">MONTHLY REPORT</span>
+                <span class="pill" id="rep-badge">정산 완료</span>
+              </div>
+              <div class="ticket__month"><span id="rep-year">2026</span><em id="rep-mm">.11</em></div>
+              <p class="ticket__with"><b id="rep-with-name">STAR</b><span id="rep-with-josa">와</span> <span id="rep-with-month">11월</span></p>
+              <div class="ticket__progress">
+                <div class="progress"><i id="rep-bar" style="width:60%"></i></div>
+                <div class="ticket__progressmeta">
+                  <span><span id="rep-pct-k">한 달의</span> <b id="rep-pct">60%</b>를 함께</span>
+                  <span><b id="rep-days">18</b> / <span id="rep-total-days">30</span>일</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="perf"><i class="notch notch--l"></i><i class="notch notch--r"></i></div>
+
+            <div class="statgrid">
+              <div class="statgrid__row statgrid__row--pair">
+                <div class="stat"><span class="stat__k" id="s-days-k">한 달 총 방문 일수</span><span class="stat__v"><b id="s-days">18</b><em>일</em></span></div>
+                <div class="stat"><span class="stat__k">최장 연속</span><span class="stat__v"><b id="s-streak">6</b><em>일</em></span></div>
+              </div>
+              <div class="statgrid__row statgrid__row--trio">
+                <div class="stat"><span class="stat__k">소통</span><span class="stat__v"><b id="s-msg">142</b><em>건</em></span></div>
+                <div class="stat"><span class="stat__k">사진</span><span class="stat__v"><b id="s-photo">24</b><em>장</em></span></div>
+                <div class="stat"><span class="stat__k">라이브 방송</span><span class="stat__v"><b id="s-live">2</b><em>회</em></span></div>
+              </div>
+              <!-- 연말 총결산에서만 — 다녀온 공연 수 · 가장 뜨거운 요일 -->
+              <div class="statgrid__row statgrid__row--pair statgrid__row--extra" id="y-extra" hidden>
+                <div class="stat"><span class="stat__k">다녀온 공연</span><span class="stat__v"><b id="s-concerts">0</b><em>회</em></span></div>
+                <div class="stat"><span class="stat__k">가장 뜨거운 요일</span><span class="stat__v"><b class="stat__txt" id="s-hotwd">—</b></span></div>
+              </div>
+            </div>
+
+            <div class="perf"><i class="notch notch--l"></i><i class="notch notch--r"></i></div>
+
+            <div class="peak">
+              <div class="peak__text">
+                <span class="peak__k" id="peak-k">가장 자주 만난 요일</span>
+                <strong class="peak__v" id="peak-v">금요일</strong>
+                <span class="peak__note" id="peak-note">금요일 4번 · 소통 총 46건</span>
+              </div>
+              <div class="bars" id="peak-bars" aria-hidden="true"></div>
+            </div>
+
+            <div class="ticket__wm" id="rep-watermark">FAN ARCHIVE<span>2026.11</span></div>
+          </article>
+
+          <section class="card pattern">
+            <div class="cardhead">
+              <div class="cardhead__text">
+                <p class="cardhead__k" id="pattern-k">WEEKDAY · PATTERN</p>
+                <p class="cardhead__title" id="pattern-title">요일별 방문 일수</p>
+              </div>
+            </div>
+            <div class="wd" id="rep-weekday" aria-hidden="true"></div>
+            <div class="insights">
+              <div class="insight">
+                <span class="insight__k" id="insight-k">가장 뜨거웠던 날</span>
+                <span class="insight__v" id="insight-best">11.14 토 · 14건</span>
+              </div>
+            </div>
+          </section>
+
+          <div class="actions">
+            <button class="btn btn--primary" type="button" id="save-report">
+              <svg class="btn__ico" viewBox="0 0 24 24"><use href="#i-save"/></svg>
+              리포트 이미지 저장
+            </button>
+            <button class="btn btn--ghost btn--xs" type="button" id="share-x" aria-label="X로 공유">
+              <b class="xmark">X</b> 공유
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════ 03 · 콘서트 티켓 & 굿즈 체크리스트 ═══════════ -->
+      <section class="screen" id="screen-tickets" aria-label="공연 · 팬미팅 티켓과 굿즈">
+        <header class="topbar">
+          <div>
+            <h1 class="topbar__title">티켓 · 굿즈</h1>
+            <p class="topbar__sub">예정 · 다녀온 공연과 굿즈</p>
+          </div>
+          <div class="topbar__tools">
+            <button class="iconbtn iconbtn--line" type="button" id="open-add" aria-label="공연 · 팬미팅 티켓 추가"><svg viewBox="0 0 24 24"><use href="#i-plus"/></svg></button>
+          </div>
+        </header>
+
+        <div class="scroll" id="scroll-tickets">
+          <div class="tickets" id="tickets"></div>
+
+          <section class="card checklist">
+            <div class="checklist__head">
+              <div class="checklist__headtext">
+                <p class="checklist__title">굿즈 체크리스트</p>
+                <p class="checklist__sub" id="check-sub">구매완료 2 · 구매예정 2</p>
+              </div>
+              <span class="checklist__count" id="check-count">2 / 4 구매완료</span>
+            </div>
+            <div class="checklist__list" id="checklist"></div>
+            <form class="checkadd" id="check-add-row" hidden novalidate>
+              <input class="input" id="check-new-name" type="text" maxlength="30" placeholder="추가할 굿즈 이름" autocomplete="off" enterkeyhint="done">
+              <div class="checkadd__acts">
+                <button class="btn btn--ghost btn--xs" type="button" id="check-add-cancel">취소</button>
+                <button class="btn btn--primary btn--xs" type="submit" id="check-add-save">추가</button>
+              </div>
+            </form>
+            <div class="checklist__acts">
+              <button class="checklist__add" type="button" id="check-add">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg>항목 추가
+              </button>
+              <button class="checklist__clear" type="button" id="check-clear">전체 비우기</button>
+            </div>
+            <div class="confirm" id="check-clear-confirm">
+              <p>체크리스트를 모두 비울까요? 구매완료 · 구매예정 표시도 함께 사라져요.</p>
+              <div class="confirm__acts">
+                <button class="btn btn--ghost btn--xs" type="button" id="check-clear-cancel">취소</button>
+                <button class="btn btn--danger btn--xs" type="button" id="check-clear-do">비우기</button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <!-- ═══════════ 04 · 덕질 가계부 ═══════════ -->
+      <section class="screen" id="screen-spend" aria-label="덕질 가계부">
+        <header class="topbar">
+          <div>
+            <h1 class="topbar__title">가계부</h1>
+            <p class="topbar__sub">달별 덕질 지출과 정기결제</p>
+          </div>
+        </header>
+
+        <div class="scroll" id="scroll-spend">
+          <section class="card spend" id="spend-card">
+            <div class="spend__head">
+              <span class="eyebrow" id="spend-eyebrow">11월 덕질 지출</span>
+              <div class="cal__nav spend__nav" role="group" aria-label="가계부 달 이동">
+                <button class="navbtn" type="button" id="spend-prev" aria-label="이전 달"><svg viewBox="0 0 24 24"><use href="#i-left"/></svg></button>
+                <span class="cal__ym" id="spend-ym">2026.11</span>
+                <button class="navbtn" type="button" id="spend-next" aria-label="다음 달"><svg viewBox="0 0 24 24"><use href="#i-right"/></svg></button>
+              </div>
+            </div>
+            <div class="spend__numrow">
+              <div class="spend__amount" id="spend-total">₩184,000</div>
+              <span class="chip chip--down" id="spend-chip">전월 −12%</span>
+            </div>
+            <div class="spend__bars" id="spend-bars"></div>
+            <div class="budget">
+              <button class="budget__hit" type="button" id="budget-edit" aria-label="월 예산 수정">
+                <span class="budget__row">
+                  <span class="budget__k" id="budget-label">월 예산 ₩250,000</span>
+                  <b id="budget-pct">74% 사용</b>
+                </span>
+                <span class="budget__hint" id="budget-hint">(눌러서 예산 변경)</span>
+                <span class="budget__track"><i id="budget-fill" style="width:73.6%"></i></span>
+              </button>
+              <form class="budget__form" id="budget-form" hidden novalidate>
+                <input class="input budget__input" id="budget-input" type="text" inputmode="numeric" maxlength="11" placeholder="이번 달 예산 (원)" autocomplete="off" enterkeyhint="done">
+                <button class="btn btn--ghost btn--xs" type="button" id="budget-cancel">취소</button>
+                <button class="btn btn--primary btn--xs" type="submit" id="budget-save">저장</button>
+              </form>
+            </div>
+          </section>
+
+          <button class="addbtn" type="button" id="spend-add">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg>지출 추가
+          </button>
+
+          <div class="card minilist" id="spend-list"></div>
+
+          <!-- 소통 구독 · 결제 예정 -->
+          <section class="card subs" id="subs-card" aria-label="소통 구독 · 결제 예정"></section>
+
+          <!-- PRO · 연간 통합 지출 -->
+          <section class="card unified" id="unified"></section>
+        </div>
+      </section>
+
+    </div><!-- /screens -->
+
+    <!-- ─────────── 하단 띠 배너 (AdMob 320×50 자리 · 무료 플랜에서만) ─────────── -->
+    <div class="adbar" id="adbar" aria-label="광고">
+      <button class="adbar__card" type="button" id="ad-banner" aria-label="광고 · K-POP 공식 굿즈 스토어">
+        <span class="adbar__tag" aria-hidden="true">AD</span>
+        <svg class="adbar__info" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M12 10.8v5.6"/><circle cx="12" cy="7.9" r="1" fill="currentColor" stroke="none"/></svg>
+        <span class="adbar__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M6.1 8.2h11.8l-1 10.6a1.5 1.5 0 0 1-1.5 1.3H8.6a1.5 1.5 0 0 1-1.5-1.3z"/><path d="M9.1 8.2V6.9a2.9 2.9 0 0 1 5.8 0v1.3"/></svg>
+        </span>
+        <span class="adbar__copy">
+          <span class="adbar__title">K-POP 공식 굿즈 스토어</span>
+          <span class="adbar__sub">월드투어 공식 MD · 포카 세트 최대 40%</span>
+        </span>
+        <span class="adbar__cta">지금 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span>
+      </button>
+    </div>
+
+    <!-- 하단 탭 -->
+    <nav class="tabbar" aria-label="주요 화면">
+      <button class="tab is-active" type="button" data-screen="home">
+        <svg viewBox="0 0 24 24"><use href="#i-chat"/></svg><span>소통</span>
+      </button>
+      <button class="tab" type="button" data-screen="report">
+        <svg viewBox="0 0 24 24"><use href="#i-chart"/></svg><span>월말정산</span>
+      </button>
+      <button class="tab" type="button" data-screen="tickets">
+        <svg viewBox="0 0 24 24"><use href="#i-ticket"/></svg><span>티켓·굿즈</span>
+      </button>
+      <button class="tab" type="button" data-screen="spend">
+        <svg viewBox="0 0 24 24"><use href="#i-wallet"/></svg><span>가계부</span>
+      </button>
+    </nav>
+    <div class="homebar"><i></i></div>
+
+    <!-- 스크림 · 시트 · 토스트 -->
+    <div class="scrim" id="scrim"></div>
+
+    <!-- ── 1초 체크: 소통 기록 ── -->
+    <div class="sheet" id="sheet-quick" role="dialog" aria-label="소통 기록하기">
+      <div class="sheet__grab"></div>
+      <div class="sheet__head">
+        <div>
+          <p class="sheet__k">QUICK CHECK · 1 SECOND</p>
+          <h2 class="sheet__title" id="quick-title">소통 기록하기</h2>
+          <p class="sheet__sub" id="quick-date">11월 30일 월요일</p>
+        </div>
+        <button class="iconbtn iconbtn--line" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="sheet__body">
+        <div class="qrows" id="quick-rows"></div>
+        <label class="field">
+          <span class="field__label">한 줄 메모 <em>선택</em></span>
+          <input class="input" id="quick-note" type="text" maxlength="100" placeholder="오늘은 어떤 소통이었나요?">
+        </label>
+      </div>
+      <div class="sheet__foot">
+        <button class="btn btn--primary btn--wide" type="button" id="quick-save">기록 저장</button>
+      </div>
+    </div>
+
+    <!-- ── 날짜별 소통 상세 ── -->
+    <div class="sheet" id="sheet-day" role="dialog" aria-label="소통 기록 상세">
+      <div class="sheet__grab"></div>
+      <div class="sheet__head">
+        <div>
+          <p class="sheet__k" id="day-k">RECORD</p>
+          <h2 class="sheet__title" id="day-title">11월 30일 월요일</h2>
+          <p class="sheet__sub" id="day-sub">기록 없음</p>
+        </div>
+        <button class="iconbtn iconbtn--line" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="sheet__body" id="day-body"></div>
+      <div class="sheet__foot" id="day-foot"></div>
+    </div>
+
+    <!-- ── 최애 프로필 편집 ── -->
+    <div class="sheet sheet--mid" id="sheet-profile" role="dialog" aria-label="최애 프로필 편집">
+      <div class="sheet__grab"></div>
+      <div class="sheet__head">
+        <div>
+          <p class="sheet__k" id="pf-k">FAVORITE · PROFILE</p>
+          <h2 class="sheet__title" id="pf-title">최애 프로필</h2>
+          <p class="sheet__sub" id="pf-sub">이름 · 데뷔/입덕일 · 생일 · 상징 컬러</p>
+        </div>
+        <button class="iconbtn iconbtn--line" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="sheet__body">
+        <div class="pfhero">
+          <span class="fav__avatar fav__avatar--lg" aria-hidden="true" id="pf-avatar"><img class="fav__avatar-img" id="pf-photo" alt="" hidden><span id="pf-initial">S</span></span>
+          <div class="pfhero__meta">
+            <strong id="pf-hero-name">STAR</strong>
+            <span>사진을 넣거나 기본 모노그램으로 두세요</span>
+          </div>
+        </div>
+        <div class="pfphoto">
+          <button class="btn btn--ghost btn--xs" type="button" id="pf-photo-pick">프로필 사진 선택</button>
+          <button class="btn btn--ghost btn--xs" type="button" id="pf-photo-reset">기본 사진 선택</button>
+          <input type="file" id="pf-photo-input" accept="image/*" hidden>
+        </div>
+
+        <label class="field">
+          <span class="field__label">최애 이름 <em id="pf-name-count">0/10</em></span>
+          <input class="input" id="pf-name" type="text" enterkeyhint="done">
+        </label>
+        <label class="field">
+          <span class="field__label">그룹명 또는 활동 분야</span>
+          <input class="input" id="pf-kind" type="text" maxlength="16">
+        </label>
+        <div class="row2">
+          <label class="field">
+            <span class="field__label">데뷔일 또는 입덕일</span>
+            <input class="input" id="pf-since" type="text" inputmode="numeric" maxlength="10" placeholder="YYYY.MM.DD" autocomplete="off">
+          </label>
+          <label class="field">
+            <span class="field__label">생일</span>
+            <input class="input" id="pf-birth" type="text" inputmode="numeric" maxlength="10" placeholder="YYYY.MM.DD" autocomplete="off">
+          </label>
+        </div>
+
+        <div class="field">
+          <span class="field__label">상징 컬러 <em>프리셋 4종 + 커스텀</em></span>
+          <div class="swatcher" id="pf-presets"></div>
+          <div class="custom">
+            <button class="custom__pick" type="button" id="pf-color" aria-label="커스텀 컬러 직접 고르기">
+              <i class="custom__swatch" id="pf-swatch" aria-hidden="true"></i>
+              <span class="custom__meta">
+                <span class="custom__k">직접 고르기</span>
+                <span class="custom__hex" id="pf-hex">#5B4BFF</span>
+              </span>
+              <svg class="custom__chev" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-right"/></svg>
+            </button>
+            <button class="btn btn--ghost btn--xs" type="button" id="pf-reset-color">초기화</button>
+          </div>
+        </div>
+      </div>
+      <div class="sheet__foot">
+        <button class="btn btn--primary btn--wide" type="button" id="pf-save">프로필 저장</button>
+        <button class="pfreset" type="button" id="pf-reset" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-refresh"/></svg>
+          <span>초기화 후 새로 시작</span>
+        </button>
+        <div class="confirm pfdel__confirm confirm--reset" id="pf-reset-confirm">
+          <p>‘<b id="pf-reset-name">STAR</b>’님의 모든 기록(소통·공연·지출)을 지우고 새로운 최애로 다시 시작할까요? 초기화 후에는 되돌릴 수 없습니다.</p>
+          <div class="confirm__acts">
+            <button class="btn btn--ghost btn--xs" type="button" id="pf-reset-cancel">취소</button>
+            <button class="btn btn--accent btn--xs" type="button" id="pf-reset-do">초기화하기</button>
+          </div>
+        </div>
+        <button class="pfdel" type="button" id="pf-del" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-trash"/></svg>
+          <span>이 아티스트 삭제</span>
+        </button>
+        <div class="confirm pfdel__confirm" id="pf-del-confirm">
+          <p>‘<b id="pf-del-name">STAR</b>’님과의 모든 기록을 삭제할까요? 삭제 후에는 되돌릴 수 없습니다.</p>
+          <div class="confirm__acts">
+            <button class="btn btn--ghost btn--xs" type="button" id="pf-del-cancel">취소</button>
+            <button class="btn btn--danger btn--xs" type="button" id="pf-del-do">삭제하기</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── 통합 검색 ── -->
+    <div class="sheet sheet--tall" id="sheet-search" role="dialog" aria-label="통합 검색">
+      <div class="sheet__grab"></div>
+      <div class="sheet__head">
+        <div>
+          <p class="sheet__k">SEARCH · ARCHIVE</p>
+          <h2 class="sheet__title">통합 검색</h2>
+          <p class="sheet__sub">소통 기록 · 공연 후기 · 굿즈를 한 번에</p>
+        </div>
+        <button class="iconbtn iconbtn--line" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="sheet__body">
+        <div class="searchfield">
+          <svg viewBox="0 0 24 24"><use href="#i-search"/></svg>
+          <input id="search-input" type="search" placeholder="키워드 · 공연장 · 굿즈 이름" aria-label="검색어">
+          <button class="searchfield__clear" type="button" id="search-clear" aria-label="검색어 지우기"><svg viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+        </div>
+        <div class="sugchips" id="search-sug"></div>
+        <div id="search-results"></div>
+      </div>
+    </div>
+
+    <!-- ── 알림 · 설정 ── -->
+    <div class="sheet sheet--tall" id="sheet-settings" role="dialog" aria-label="알림과 설정">
+      <div class="sheet__grab"></div>
+      <div class="sheet__head">
+        <div>
+          <p class="sheet__k">SETTINGS</p>
+          <h2 class="sheet__title">알림 · 설정</h2>
+          <p class="sheet__sub">리마인더 · 데이터 · 앱</p>
+        </div>
+        <button class="iconbtn iconbtn--line" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="sheet__body">
+        <p class="sect__k">플랜</p>
+        <button class="listrow" type="button" id="set-pro">
+          <span class="listrow__ico listrow__ico--pro"><svg viewBox="0 0 24 24"><use href="#i-spark"/></svg></span>
+          <span class="listrow__body">
+            <span class="listrow__k">FAN ARCHIVE PRO</span>
+            <span class="listrow__d" id="set-pro-d">무료 플랜 · 최애 1명 · 심플 · 다크 카드</span>
+          </span>
+          <span class="probadge" id="set-pro-badge">PRO</span>
+          <svg class="listrow__arrow" viewBox="0 0 24 24"><use href="#i-right"/></svg>
+        </button>
+
+        <p class="sect__k">알림</p>
+        <div class="listrow">
+          <span class="listrow__ico"><svg viewBox="0 0 24 24"><use href="#i-bell"/></svg></span>
+          <span class="listrow__body">
+            <span class="listrow__k">소통 리마인더</span>
+            <span class="listrow__d">매일 23:00 · 기록 없는 날</span>
+          </span>
+          <button class="switch is-on" type="button" id="set-remind" role="switch" aria-checked="true" aria-label="소통 리마인더"><i></i></button>
+        </div>
+        <div class="listrow">
+          <span class="listrow__ico"><svg viewBox="0 0 24 24"><use href="#i-chart"/></svg></span>
+          <span class="listrow__body">
+            <span class="listrow__k">월말정산 알림</span>
+            <span class="listrow__d">매달 1일 아침 · 지난 달 정산 알림</span>
+          </span>
+          <button class="switch" type="button" id="set-monthly" role="switch" aria-checked="false" aria-label="월말정산 알림"><i></i></button>
+        </div>
+        <div class="listrow">
+          <span class="listrow__ico"><svg viewBox="0 0 24 24"><use href="#i-wallet"/></svg></span>
+          <span class="listrow__body">
+            <span class="listrow__k">구독 결제 알림</span>
+            <span class="listrow__d" id="set-billing-d">1일 전 · 구독 2건</span>
+          </span>
+          <button class="switch is-on" type="button" id="set-billing" role="switch" aria-checked="true" aria-label="구독 결제 알림"><i></i></button>
+        </div>
+        <div class="billingopt" id="billing-opt">
+          <div class="billingopt__row">
+            <span class="billingopt__k">알림 시점</span>
+            <div class="leadchips" id="billing-leads" role="group" aria-label="구독 결제 알림 시점">
+              <button class="lead" type="button" data-lead="0">당일</button>
+              <button class="lead is-on" type="button" data-lead="1">1일 전 <em>추천</em></button>
+              <button class="lead" type="button" data-lead="3">3일 전</button>
+              <button class="lead" type="button" data-lead="7">7일 전</button>
+            </div>
+          </div>
+          <p class="billingopt__pk">알림 미리보기</p>
+          <div class="pushprev" id="billing-preview"></div>
+        </div>
+
+        <p class="sect__k">앱</p>
+        <button class="listrow" type="button" id="set-splash">
+          <span class="listrow__ico"><svg viewBox="0 0 24 24"><use href="#i-play"/></svg></span>
+          <span class="listrow__body">
+            <span class="listrow__k">시작 화면 다시 보기</span>
+            <span class="listrow__d">FAN ARCHIVE 스플래시 → 홈</span>
+          </span>
+          <svg class="listrow__arrow" viewBox="0 0 24 24"><use href="#i-right"/></svg>
+        </button>
+        <button class="listrow" type="button" id="set-profile">
+          <span class="listrow__ico"><svg viewBox="0 0 24 24"><use href="#i-pen"/></svg></span>
+          <span class="listrow__body">
+            <span class="listrow__k">최애 프로필 편집</span>
+            <span class="listrow__d">이름 · 데뷔/입덕일 · 생일 · 상징 컬러</span>
+          </span>
+          <svg class="listrow__arrow" viewBox="0 0 24 24"><use href="#i-right"/></svg>
+        </button>
+
+        <p class="sect__k">고객지원 · 안내</p>
+        <button class="listrow" type="button" id="set-notices">
+          <span class="listrow__ico"><svg viewBox="0 0 24 24"><use href="#i-note"/></svg></span>
+          <span class="listrow__body">
+            <span class="listrow__k">공지사항<i class="newdot" id="notice-dot">N</i></span>
+            <span class="listrow__d" id="set-notices-d">업데이트 · 앱 소식</span>
+          </span>
+          <svg class="listrow__arrow" viewBox="0 0 24 24"><use href="#i-right"/></svg>
+        </button>
+        <button class="listrow" type="button" id="set-inquiry">
+          <span class="listrow__ico"><svg viewBox="0 0 24 24"><use href="#i-chat"/></svg></span>
+          <span class="listrow__body">
+            <span class="listrow__k">문의하기</span>
+            <span class="listrow__d">기능 제안 · 오류 신고 · 결제(PRO)</span>
+          </span>
+          <svg class="listrow__arrow" viewBox="0 0 24 24"><use href="#i-right"/></svg>
+        </button>
+
+        <p class="sect__k">데이터</p>
+        <p class="datastat" id="set-data-stat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-lock"/></svg>
+          <span id="set-data-stat-k" data-ellipsis="1">이 기기에 안전하게 보관 중 · 아직 백업 안 함</span>
+        </p>
+        <p style="margin:-2px 0 10px;font-size:12px;color:var(--muted);line-height:1.45;letter-spacing:-.01em">서버 없이 이 기기에만 저장되므로, 앱을 삭제하기 전엔 꼭 백업해 주세요.</p>
+        <button class="listrow" type="button" id="set-backup">
+          <span class="listrow__ico"><svg viewBox="0 0 24 24"><use href="#i-download"/></svg></span>
+          <span class="listrow__body">
+            <span class="listrow__k">백업 파일 저장</span>
+            <span class="listrow__d">모든 기록을 백업 파일로 저장</span>
+          </span>
+          <svg class="listrow__arrow" viewBox="0 0 24 24"><use href="#i-right"/></svg>
+        </button>
+        <button class="listrow" type="button" id="set-restore">
+          <span class="listrow__ico"><svg viewBox="0 0 24 24"><use href="#i-folder"/></svg></span>
+          <span class="listrow__body">
+            <span class="listrow__k">백업 불러오기</span>
+            <span class="listrow__d">저장해 둔 백업 파일로 모든 기록 복원</span>
+          </span>
+          <svg class="listrow__arrow" viewBox="0 0 24 24"><use href="#i-right"/></svg>
+        </button>
+        <input type="file" id="restore-input" accept="application/json,.json" hidden>
+        <button class="listrow listrow--danger" type="button" id="set-reset">
+          <span class="listrow__ico"><svg viewBox="0 0 24 24"><use href="#i-refresh"/></svg></span>
+          <span class="listrow__body">
+            <span class="listrow__k">데이터 초기화</span>
+            <span class="listrow__d">모든 기록을 지우고 처음 상태로 되돌립니다</span>
+          </span>
+          <svg class="listrow__arrow" viewBox="0 0 24 24"><use href="#i-right"/></svg>
+        </button>
+        <div class="confirm" id="reset-confirm">
+          <p>이 기기에 저장된 모든 기록을 지우고 처음 상태로 되돌릴까요? 되돌릴 수 없습니다.</p>
+          <div class="confirm__acts">
+            <button class="btn btn--ghost btn--xs" type="button" id="reset-cancel">취소</button>
+            <button class="btn btn--danger btn--xs" type="button" id="reset-do">초기화</button>
+          </div>
+        </div>
+
+        <p class="appinfo"><svg viewBox="0 0 24 24"><use href="#i-lock"/></svg>FAN ARCHIVE v1.0.7 · 기록은 이 기기에만 저장돼요</p>
+      </div>
+    </div>
+
+    <!-- ── 지출 · 티켓 추가 ── -->
+    <div class="sheet" id="sheet-add" role="dialog" aria-label="새 지출·티켓 추가">
+      <div class="sheet__grab"></div>
+      <div class="sheet__head">
+        <div>
+          <p class="sheet__k">ADD · RECORD</p>
+          <h2 class="sheet__title" id="add-title">지출 추가</h2>
+          <p class="sheet__sub" id="add-sub">이번 달 덕질 지출</p>
+        </div>
+        <button class="iconbtn iconbtn--line" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="sheet__body">
+        <div id="add-spend">
+          <div class="field">
+            <span class="field__label">카테고리</span>
+            <div class="cats" id="add-cats">
+              <button class="cat is-on" type="button" data-cat="show">공연·티켓</button>
+              <button class="cat" type="button" data-cat="album">앨범·포카</button>
+              <button class="cat" type="button" data-cat="goods">굿즈</button>
+              <button class="cat" type="button" data-cat="sub">소통·구독</button>
+              <button class="cat" type="button" data-cat="custom">기타</button>
+            </div>
+          </div>
+          <label class="field">
+            <span class="field__label">항목</span>
+            <input class="input" id="add-name" type="text" maxlength="24" placeholder="예) 앨범 〈SCOPE〉 한정판">
+          </label>
+          <div class="row2">
+            <label class="field">
+              <span class="field__label">금액</span>
+              <input class="input" id="add-amount" type="text" inputmode="numeric" placeholder="0" autocomplete="off">
+            </label>
+            <label class="field">
+              <span class="field__label">날짜</span>
+              <input class="input" id="add-date" type="text" inputmode="numeric" maxlength="10" placeholder="YYYY.MM.DD" autocomplete="off">
+            </label>
+          </div>
+        </div>
+
+        <div id="add-ticket" hidden>
+          <div class="field">
+            <span class="field__label">공연 유형 <em>카드·상세에 표시돼요</em></span>
+            <div class="cats" id="tk-kinds">
+              <button class="cat is-on" type="button" data-kind="콘서트">콘서트</button>
+              <button class="cat" type="button" data-kind="팬미팅">팬미팅</button>
+              <button class="cat" type="button" data-kind="기타">기타</button>
+            </div>
+          </div>
+          <label class="field">
+            <span class="field__label">공연명</span>
+            <input class="input" id="tk-title" type="text" maxlength="34" placeholder="예) STAR 1st CONCERT — STAR SCOPE">
+          </label>
+          <div class="row2">
+            <label class="field">
+              <span class="field__label">날짜</span>
+              <input class="input" id="tk-date" type="text" inputmode="numeric" maxlength="10" placeholder="YYYY.MM.DD" autocomplete="off">
+            </label>
+            <label class="field">
+              <span class="field__label">시각</span>
+              <input class="input" id="tk-time" type="text" inputmode="numeric" maxlength="5" placeholder="19:30" autocomplete="off">
+            </label>
+          </div>
+          <label class="field">
+            <span class="field__label">공연장</span>
+            <input class="input" id="tk-venue" type="text" maxlength="30" placeholder="예) KSPO DOME · 서울 올림픽공원">
+          </label>
+          <div class="row3">
+            <label class="field">
+              <span class="field__label">구역</span>
+              <input class="input" id="tk-zone" type="text" maxlength="4" placeholder="R">
+            </label>
+            <label class="field">
+              <span class="field__label">열</span>
+              <input class="input" id="tk-row" type="text" maxlength="4" placeholder="3">
+            </label>
+            <label class="field">
+              <span class="field__label">번호</span>
+              <input class="input" id="tk-seat" type="text" maxlength="4" placeholder="12">
+            </label>
+          </div>
+        </div>
+      </div>
+      <div class="sheet__foot">
+        <button class="btn btn--primary btn--wide" type="button" id="add-save">저장</button>
+      </div>
+    </div>
+
+    <!-- ── 구독 결제 등록 · 편집 ── -->
+    <div class="sheet" id="sheet-billing" role="dialog" aria-label="구독 결제 등록">
+      <div class="sheet__grab"></div>
+      <div class="sheet__head">
+        <div>
+          <p class="sheet__k" id="bl-k">SUBSCRIPTION · REGISTER</p>
+          <h2 class="sheet__title" id="bl-title">구독 결제 등록</h2>
+          <p class="sheet__sub" id="bl-sub">버블 · 프롬 정기결제를 등록하면 결제 전에 알려드려요</p>
+        </div>
+        <button class="iconbtn iconbtn--line" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="sheet__body">
+        <div class="field">
+          <span class="field__label">소통 어플</span>
+          <div class="cats" id="bl-apps">
+            <button class="cat is-on" type="button" data-app="버블">버블</button>
+            <button class="cat" type="button" data-app="프롬">프롬</button>
+            <button class="cat" type="button" data-app="위버스 DM">위버스 DM</button>
+            <button class="cat" type="button" data-app="__custom">직접입력</button>
+          </div>
+          <div class="blcustom" id="bl-custom-field" hidden>
+            <input class="input" id="bl-app-custom" type="text" maxlength="12" placeholder="" autocomplete="off" aria-label="소통 어플 이름">
+          </div>
+        </div>
+
+        <label class="field">
+          <span class="field__label">월 구독료 <em>숫자만 입력</em></span>
+          <span class="moneyfield">
+            <input class="input" id="bl-amount" type="text" inputmode="numeric" placeholder="4,500" autocomplete="off">
+            <span class="moneyfield__unit">원</span>
+          </span>
+        </label>
+
+        <div class="field">
+          <span class="field__label">매월 결제일 <em id="bl-day-label">매월 15일</em></span>
+          <div class="daygrid" id="bl-days"></div>
+        </div>
+
+        <div class="blprev" id="bl-preview"></div>
+      </div>
+      <div class="sheet__foot" id="bl-foot">
+        <button class="btn btn--ghost btn--xs" type="button" id="bl-delete" hidden>삭제</button>
+        <button class="btn btn--primary" type="button" id="bl-save">구독 저장</button>
+      </div>
+    </div>
+
+    <!-- ── 콘서트 상세 · 현장 인증샷 · 후기 ── -->
+    <div class="sheet sheet--tall" id="sheet-concert" role="dialog" aria-label="공연 상세">
+      <div class="sheet__grab"></div>
+      <div class="sheet__head">
+        <div>
+          <p class="sheet__k">CONCERT · MEMORY</p>
+          <h2 class="sheet__title" id="ct-title">공연 상세</h2>
+          <p class="sheet__sub" id="ct-sub">12.09 수 · 19:30 · KSPO DOME</p>
+        </div>
+        <button class="iconbtn iconbtn--line" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="sheet__body" id="ct-body"></div>
+      <div class="sheet__foot">
+        <button class="btn btn--primary btn--wide" type="button" id="ct-save">
+          <svg class="btn__ico" viewBox="0 0 24 24"><use href="#i-save"/></svg>
+          저장
+        </button>
+        <button class="pfdel" type="button" id="ct-del">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-trash"/></svg>
+          <span>이 공연 삭제</span>
+        </button>
+        <div class="confirm pfdel__confirm" id="ct-del-confirm">
+          <p>이 공연과 후기 · 인증샷 · 셋리스트를 삭제할까요? 삭제 후에는 되돌릴 수 없습니다.</p>
+          <div class="confirm__acts">
+            <button class="btn btn--ghost btn--xs" type="button" id="ct-del-cancel">취소</button>
+            <button class="btn btn--danger btn--xs" type="button" id="ct-del-do">삭제하기</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── 공연장별 후기 ── -->
+    <div class="sheet sheet--tall" id="sheet-venues" role="dialog" aria-label="공연장별 후기">
+      <div class="sheet__grab"></div>
+      <div class="sheet__head">
+        <div>
+          <p class="sheet__k">VENUE · REVIEWS</p>
+          <h2 class="sheet__title">공연장별 후기</h2>
+          <p class="sheet__sub" id="vn-sub">다녀온 공연 6건 · 공연장 3곳</p>
+        </div>
+        <button class="iconbtn iconbtn--line" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="sheet__body">
+        <div class="vnsum" id="vn-sum"></div>
+        <div class="vnchips" id="vn-chips" role="group" aria-label="공연장 빠른 필터"></div>
+        <div class="vgroups" id="vn-groups"></div>
+      </div>
+    </div>
+
+    <!-- ── 리포트 월 선택 ── -->
+    <div class="sheet sheet--mini" id="sheet-month" role="dialog" aria-label="정산할 달 선택">
+      <div class="sheet__grab"></div>
+      <div class="sheet__head">
+        <div>
+          <p class="sheet__k">REPORT · PERIOD</p>
+          <h2 class="sheet__title">정산 기간</h2>
+        </div>
+        <button class="iconbtn iconbtn--line" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="sheet__body" id="month-list"></div>
+    </div>
+
+    <!-- ── 최애 아티스트 목록 · 전환 ── -->
+    <div class="sheet" id="sheet-artists" role="dialog" aria-label="최애 아티스트 전환">
+      <div class="sheet__grab"></div>
+      <div class="sheet__head">
+        <div>
+          <p class="sheet__k">FAVORITES · MULTI</p>
+          <h2 class="sheet__title">최애 아티스트</h2>
+          <p class="sheet__sub" id="artists-sub">현재 STAR · 2명 등록</p>
+        </div>
+        <button class="iconbtn iconbtn--line" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="sheet__body">
+        <div class="alist" id="artists-list"></div>
+        <button class="aadd" type="button" id="artist-add">
+          <span class="aadd__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg></span>
+          <span class="aadd__body">
+            <b>새 아티스트 추가</b>
+            <span id="artist-add-sub">무료는 1명까지 · PRO에서 무제한</span>
+          </span>
+          <span class="probadge" data-pro-only>PRO</span>
+        </button>
+        <div class="probanner" id="artists-banner">
+          <span class="probanner__mark">PRO</span>
+          <p><b>최애 무제한 · 1초 전환</b><span>무료 플랜은 1명까지 등록돼요</span></p>
+          <button class="btn btn--ghost btn--xs" type="button" id="artists-pro">혜택 보기</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── FAN ARCHIVE PRO 안내 ── -->
+    <div class="sheet" id="sheet-pro" role="dialog" aria-label="FAN ARCHIVE PRO">
+      <div class="sheet__grab"></div>
+      <div class="sheet__head">
+        <div>
+          <p class="sheet__k">FAN ARCHIVE · MEMBERSHIP</p>
+          <h2 class="sheet__title">FAN ARCHIVE PRO</h2>
+          <p class="sheet__sub">무료는 1명, PRO는 무제한</p>
+        </div>
+        <button class="iconbtn iconbtn--line" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="sheet__body">
+        <div class="prohero">
+          <div class="prohero__top">
+            <span class="prohero__mark">PRO</span>
+            <span class="prohero__state" id="pro-state">무료 플랜</span>
+          </div>
+          <p class="prohero__t">겸덕을 위한 아카이브</p>
+          <p class="prohero__d">최애 무제한 · 프리미엄 카드 · 통합 지출 · 광고 없음</p>
+          <div class="prohero__monos" id="pro-monos"></div>
+        </div>
+
+        <div class="protable">
+          <div class="prow prow--head">
+            <span class="prow__ico"></span>
+            <span class="prow__body">혜택</span>
+            <span class="prow__v">무료</span>
+            <span class="prow__v is-pro">PRO</span>
+          </div>
+          <div class="prow">
+            <span class="prow__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-people"/></svg></span>
+            <span class="prow__body"><b>최애 무제한 등록</b><span>겸덕 · 멤버별 관리</span></span>
+            <span class="prow__v">1명</span>
+            <span class="prow__v is-pro">무제한</span>
+          </div>
+          <div class="prow">
+            <span class="prow__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-image"/></svg></span>
+            <span class="prow__body"><b>리포트 카드 스킨</b><span>파스텔 · 프리미엄 스킨 · 워터마크 제거</span></span>
+            <span class="prow__v">심플 · 다크</span>
+            <span class="prow__v is-pro">파스텔 스킨<br>워터마크 제거</span>
+          </div>
+          <div class="prow">
+            <span class="prow__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wallet"/></svg></span>
+            <span class="prow__body"><b>통합 · 연간 지출</b><span>여러 최애 지출 한 번에 합산</span></span>
+            <span class="prow__v">미제공</span>
+            <span class="prow__v is-pro">제공</span>
+          </div>
+          <div class="prow">
+            <span class="prow__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-noad"/></svg></span>
+            <span class="prow__body"><b>광고 제거 · 인증샷</b><span>현장 · 티켓 인증샷 첨부</span></span>
+            <span class="prow__v">광고 · 5장</span>
+            <span class="prow__v is-pro">0 · 무제한</span>
+          </div>
+        </div>
+
+        <p class="sect__k">요금제</p>
+        <div class="plans" id="pro-plans">
+          <button class="plan" type="button" data-plan="monthly">
+            <span class="plan__k">월간</span>
+            <b class="plan__v">₩3,900</b>
+            <span class="plan__d">매월 결제</span>
+          </button>
+          <button class="plan is-on" type="button" data-plan="yearly">
+            <span class="plan__flag">2개월 무료</span>
+            <span class="plan__k">연간</span>
+            <b class="plan__v">₩29,000</b>
+            <span class="plan__d">월 ₩2,417</span>
+          </button>
+        </div>
+        <div class="promo" id="pro-promo">
+          <span class="promo__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tag"/></svg></span>
+          <input class="promo__input" id="promo-code" type="text" inputmode="text" autocomplete="off"
+                 autocapitalize="characters" spellcheck="false" maxlength="20"
+                 placeholder="프로모션 코드 (예: SOSOOPEN)" aria-label="프로모션 코드">
+          <button class="promo__btn" type="button" id="promo-apply">적용</button>
+        </div>
+        <p class="pronote">데모 화면이에요 · 실제 결제는 스토어 등록 후 Google Play Billing으로 연결돼요</p>
+      </div>
+      <div class="sheet__foot">
+        <p class="prorefund">결제·환불은 Google Play 결제 정책 및 관련 법령을 따르며, 디지털 구독 상품 특성상 PRO 기능 이용 후 단순 변심에 의한 환불은 제한될 수 있어요.</p>
+        <button class="btn btn--primary btn--wide" type="button" id="pro-apply">PRO 체험 적용하기</button>
+      </div>
+    </div>
+
+    <!-- ── 공지사항 ── -->
+    <div class="sheet" id="sheet-notices" role="dialog" aria-label="공지사항">
+      <div class="sheet__grab"></div>
+      <div class="sheet__head">
+        <div>
+          <p class="sheet__k">NOTICE · ARCHIVE</p>
+          <h2 class="sheet__title">공지사항</h2>
+          <p class="sheet__sub" id="noti-sub">업데이트 소식과 안내 4건</p>
+        </div>
+        <button class="iconbtn iconbtn--line" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="sheet__body">
+        <div class="notilist" id="noti-list"></div>
+        <p class="notifoot"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-bell"/></svg>중요한 안내는 앱 알림으로도 알려드려요</p>
+      </div>
+    </div>
+
+    <!-- ── 문의하기 ── -->
+    <div class="sheet" id="sheet-inquiry" role="dialog" aria-label="문의하기">
+      <div class="sheet__grab"></div>
+      <div class="sheet__head">
+        <div>
+          <p class="sheet__k">INQUIRY · SUPPORT</p>
+          <h2 class="sheet__title">문의하기</h2>
+          <p class="sheet__sub">보통 1~2일 안에 답변드려요</p>
+        </div>
+        <button class="iconbtn iconbtn--line" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="sheet__body">
+        <div id="inq-form">
+          <div class="field">
+            <span class="field__label">문의 유형</span>
+            <div class="cats" id="inq-types">
+              <button class="cat is-on" type="button" data-inq="기능 제안">기능 제안</button>
+              <button class="cat" type="button" data-inq="오류 신고">오류 신고</button>
+              <button class="cat" type="button" data-inq="결제·PRO">결제·PRO</button>
+              <button class="cat" type="button" data-inq="기타">기타</button>
+            </div>
+          </div>
+          <label class="field">
+            <span class="field__label">답변 받을 이메일</span>
+            <input class="input" id="inq-email" type="email" maxlength="48" placeholder="name@example.com" autocomplete="email" spellcheck="false">
+          </label>
+          <label class="field">
+            <span class="field__label">문의 내용 <em>최대 300자</em></span>
+            <textarea class="textarea" id="inq-text" rows="5" maxlength="300" placeholder="불편했던 점이나 제안하고 싶은 기능을 적어 주세요."></textarea>
+          </label>
+          <div class="inqsent" id="inq-sent" hidden></div>
+          <div class="inqfaq">
+            <p class="sect__k">자주 묻는 질문</p>
+            <div class="faq"><b>기록은 어디에 저장되나요?</b><span>기기 안(localStorage)에만 저장되고 서버로 보내지 않아요.</span></div>
+            <div class="faq"><b>문의하면 무엇이 전달되나요?</b><span>답변 받을 이메일과 문의 내용만 전달되고, 나머지 기록·사진은 기기에만 남아요.</span></div>
+            <div class="faq"><b>PRO 결제가 실제로 되나요?</b><span>지금은 데모예요. PRO 체험은 결제 없이 켜고 끌 수 있어요.</span></div>
+          </div>
+        </div>
+        <div class="inqdone" id="inq-done" hidden></div>
+      </div>
+      <div class="sheet__foot">
+        <button class="btn btn--primary btn--wide" type="button" id="inq-send">문의 보내기</button>
+      </div>
+    </div>
+
+    <!-- ── 상징 컬러 직접 고르기 (인앱 커스텀 피커) ── -->
+    <div class="scrim scrim--over" id="scrim-cp"></div>
+    <div class="sheet sheet--over" id="sheet-color" role="dialog" aria-label="상징 컬러 직접 고르기">
+      <div class="sheet__grab"></div>
+      <div class="sheet__head">
+        <div>
+          <p class="sheet__k">ACCENT · CUSTOM</p>
+          <h2 class="sheet__title">색 직접 고르기</h2>
+          <p class="sheet__sub">채도 · 명도 · 색조 · HEX</p>
+        </div>
+        <button class="iconbtn iconbtn--line" type="button" data-cp-close aria-label="닫기"><svg viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="sheet__body">
+        <div class="cp-preview">
+          <span class="cp-preview__chip" id="cp-preview"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-spark"/></svg></span>
+          <span class="cp-preview__meta">
+            <span class="cp-preview__k">적용될 상징 컬러</span>
+            <span class="cp-preview__hex" id="cp-hex">#5B4BFF</span>
+          </span>
+          <label class="cp-hexfield">
+            <span class="cp-hexfield__k">HEX</span>
+            <input class="input cp-hexfield__in" id="cp-hex-input" type="text" maxlength="7" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="HEX 코드 직접 입력">
+          </label>
+        </div>
+
+        <div class="cp-pad" id="cp-sv" role="slider" tabindex="0" aria-label="채도와 명도" aria-valuetext="채도와 명도">
+          <span class="cp-pad__dot" id="cp-dot"></span>
+        </div>
+
+        <div class="cp-hue">
+          <span class="cp-hue__k">색조</span>
+          <span class="cp-hue__track" id="cp-hue" role="slider" tabindex="0" aria-label="색조">
+            <span class="cp-hue__dot" id="cp-hue-dot"></span>
+          </span>
+        </div>
+
+        <p class="cp-sect">추천 팔레트</p>
+        <div class="cp-chips" id="cp-chips"></div>
+      </div>
+      <div class="sheet__foot cp-foot">
+        <button class="btn btn--ghost" type="button" id="cp-cancel">취소</button>
+        <button class="btn btn--primary" type="button" id="cp-apply">적용</button>
+      </div>
+    </div>
+
+    <!-- ── 프로필 사진 위치 맞추기 (정사각형 크롭) ──
+         파일을 고르면 바로 잘라 저장하지 않고, 이 화면에서 끌어서 위치를 옮기고
+         두 손가락 핀치로 1.0x~3.0x 확대한 뒤 적용한다.
+         위: 흰 바(← / 적용하기) · 가운데: 화면 폭을 꽉 채운 정사각형 프레임
+         사진은 프레임 밖까지 그대로 보이고, 잘려 나갈 바깥만 반투명 어둡게 덮는다. -->
+    <div class="cropper" id="photo-cropper" role="dialog" aria-modal="true" aria-label="프로필 사진 위치 맞추기" aria-hidden="true">
+      <div class="cropper__bar">
+        <button class="cropper__back" id="crop-cancel" type="button" aria-label="취소">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-left"/></svg>
+        </button>
+        <button class="cropper__apply" id="crop-apply" type="button">적용하기</button>
+      </div>
+
+      <div class="cropper__stage" id="crop-stage">
+        <!-- 사진이 들어가는 정사각형 — 프레임과 같은 자리·같은 크기 -->
+        <div class="cropper__box">
+          <img class="cropper__img" id="crop-img" alt="프로필 사진 미리보기" draggable="false">
+        </div>
+        <!-- 잘려 나갈 바깥만 어둡게 덮는 마스크 (프레임 자체는 투명) -->
+        <div class="cropper__frame" id="crop-frame" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status"></div>
+    <!-- ── 시작 화면 (스플래시) ── -->
+    <div class="splash splash--mag is-open" id="view-splash" aria-label="FAN ARCHIVE 시작 화면">
+      <div class="splash__main splash__main--c">
+        <div class="cmag">
+          <span class="cmag__mark"><img src="icons/icon.svg" alt="" width="26" height="26"></span>
+          <p class="cmag__kick">최애 덕질 기록장</p>
+          <h1 class="cmag__logo"><span>FAN</span><span>ARCHIVE</span></h1>
+          <div class="cmag__rule"><i></i></div>
+          <p class="cmag__tag">최애와 보낸 모든 날의 기록</p>
+        </div>
+      </div>
+
+      <div class="splash__foot">
+        <button class="btn btn--primary btn--wide" type="button" id="splash-start">시작하기</button>
+        <p class="splash__meta">VER 1.0.7 · FAN ARCHIVE</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
