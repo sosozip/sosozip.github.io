@@ -149,6 +149,7 @@ svg:has(> use){
   box-shadow:0 6px 16px -10px rgba(20,27,52,.55);
   transition:transform .18s ease,box-shadow .18s ease;
 }
+.pagefoot__badge svg,
 .pagefoot__badge img{display:block;width:180px;height:40px;border-radius:10px}
 .pagefoot__badge:hover{transform:translateY(-1px);box-shadow:0 10px 20px -12px rgba(20,27,52,.62)}
 .pagefoot__badge:active{transform:scale(.98)}
